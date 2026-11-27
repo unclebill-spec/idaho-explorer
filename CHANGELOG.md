@@ -1,6 +1,9 @@
 # Idaho Explorer — change log
 
 Newest first. Times are ET.
+## 2026-11-26
+- 23:28 ET: Listings refresh r26: +0 new, -24 sold/off-market, 14 price drops, 16 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
+
 ## 2026-11-16
 - 11:23 ET: State switcher: add Nebraska, South Dakota, North Dakota
 
