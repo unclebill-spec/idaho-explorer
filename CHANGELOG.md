@@ -1,6 +1,9 @@
 # Idaho Explorer — change log
 
 Newest first. Times are ET.
+## 2026-11-29
+- 14:21 ET: Listings refresh r27: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r27-2026-11-28)
+
 ## 2026-11-26
 - 23:31 ET: Restore 1 big-land listing dropped when Zillow detail pages 403'd
 - 23:28 ET: Listings refresh r26: +0 new, -24 sold/off-market, 14 price drops, 16 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
