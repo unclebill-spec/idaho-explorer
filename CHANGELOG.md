@@ -2,6 +2,7 @@
 
 Newest first. Times are ET.
 ## 2026-12-08
+- 14:03 ET: Idaho: restore big-land Wyoming Trl, Lava Hot Springs dropped when detail pages 403'd (source kept the new 160 Wapi Rd, American Falls); weekly sweep 2026-12-08
 - 13:51 ET: Weekly sweep 2026-12-08: +0 new, -3 sold/off-market, 2 price drops, 6 price changes; perm RN jobs 334->333; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r30-2026-12-08)
 
 ## 2026-12-07
