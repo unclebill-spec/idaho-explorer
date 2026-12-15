@@ -1,6 +1,9 @@
 # Idaho Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-15
+- 14:00 ET: Weekly sweep 2026-12-15: +0 new, -2 sold/off-market, 7 price drops, 9 price changes; perm RN jobs 333->317; bigland rechecked; cavefalls stale (source blocked, old data kept) (weekly sweep r31-2026-12-15)
+
 ## 2026-12-08
 - 14:03 ET: Idaho: restore big-land Wyoming Trl, Lava Hot Springs dropped when detail pages 403'd (source kept the new 160 Wapi Rd, American Falls); weekly sweep 2026-12-08
 - 13:51 ET: Weekly sweep 2026-12-08: +0 new, -3 sold/off-market, 2 price drops, 6 price changes; perm RN jobs 334->333; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r30-2026-12-08)
