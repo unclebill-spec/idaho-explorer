@@ -1,6 +1,10 @@
 # Idaho Explorer — change log
 
 Newest first. Times are ET.
+
+## 2026-12-16
+- 19:55 ET: Webhook refresh 2026-12-16: 1 price drop, -1 sold; perm RN jobs kept
+
 ## 2026-12-15
 - 14:00 ET: Weekly sweep 2026-12-15: +0 new, -2 sold/off-market, 7 price drops, 9 price changes; perm RN jobs 333->317; bigland rechecked; cavefalls stale (source blocked, old data kept) (weekly sweep r31-2026-12-15)
 
