@@ -2,6 +2,13 @@
 
 Newest first. Times are ET.
 
+## 2026-12-28
+- 08:34 ET: Webhook refresh 2026-12-28: 802 107 E Sunnyside Rd Unit 107, Idaho Falls price 259900 -> 269900; kept 635 El Rancho Blvd, Pocatello (Realtor detail is older MLS 578061); perm RN jobs 308 -> 313
+- 08:33 ET: Webhook refresh 2026-12-28: Idaho Sunnyside price rise
+
+## 2026-12-22
+- 13:33 ET: Weekly sweep 2026-12-22: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; perm RN jobs 317->308; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r32-2026-12-22)
+
 ## 2026-12-16
 - 19:55 ET: Webhook refresh 2026-12-16: 1 price drop, -1 sold; perm RN jobs kept
 
